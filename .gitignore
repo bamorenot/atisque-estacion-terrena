@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.kombai/
+# registros de pruebas locales; solo se versiona el ejemplo del simulador
+grabaciones/*
+!grabaciones/ejemplo_simulador.csv
